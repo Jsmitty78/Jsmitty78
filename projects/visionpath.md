@@ -1,54 +1,37 @@
 <p align="right"><strong>English</strong> | <a href="visionpath.ja.md">日本語</a></p>
 
-# VisionPath and PathOne research
+# The Shaky Walker Effect
 
-[Back to profile](../README.md) · [All projects](INDEX.md) · [VisionPath](https://visionpath.tech)
+[Back to profile](../README.md) · [All projects](INDEX.md)
 
-**Assistive mobility · Product discovery · Camera research · Work in progress**
+**Selected for AROB 2027 · Presentation scheduled for January 2027 · Beppu, Japan**
 
-I founded VisionPath to explore how technology can support older adults and people with visual impairments. PathOne is the planned smart-walker product within that work.
+How can a camera on a moving walker keep track of the world around it? Our research examines how gait-induced camera motion affects real-time object detection and explores ways to keep detections stable.
 
-## What I have worked on
+<a href="https://isarob.org/symposium/"><img src="https://isarob.org/symposium/includes/img/beppu.png" alt="Beppu, Japan — host city of AROB 2027" width="640"></a>
+<sub>Host-city image from the official AROB website.</sub>
 
-- Product direction and conversations about mobility needs in care settings.
-- Camera-based object-detection research, including my PBL2 university project.
-- Planning the sensing, feedback, and evaluation needed for a future integrated walker.
+<a id="related-research"></a>
+## Research focus
 
-## Current stage
+- **Benchmark the effect of movement:** examine object detection under camera motion caused by walking with a walker.
+- **Explore more stable detections:** investigate motion mitigation and tracking for real-time vision.
+- **Connect vision research to mobility needs:** study a practical challenge for camera-based assistive technology.
 
-As of November 2026, a complete integrated PathOne prototype has not been built. LiDAR setup and gait analysis are unfinished. Camera research and component experiments should not be presented as a deployed walker, a completed facility pilot, or evidence of fall prevention.
+This work grew out of my interest in assistive mobility through VisionPath and my university camera-research project.
 
-The separate [Pathway Oxford hackathon project](https://github.com/Jsmitty78/Pathway-Oxford1stPlaceHackathon) documents a team hackathon demonstration. It is not proof that PathOne has reached the same implementation stage.
+## AROB 2027
 
-## Related research
+**Steadying the Shaky Walker: Benchmarking and Mitigating Gait-Induced Camera Motion for Real-Time Object Detection**
 
-My submission, **“Steadying the Shaky Walker: Benchmarking and Mitigating Gait-Induced Camera Motion for Real-Time Object Detection,”** was accepted for presentation at AROB 2027 in November 2026. Acceptance is distinct from publication, a completed presentation, or independently reproduced experimental results.
+Selected for the **32nd International Symposium on Artificial Life and Robotics**, held at B-Con PLAZA in Beppu. Our presentation is scheduled for **January 21, 2027**, in **GS47: Robot vision and image processing 4** (paper **GS47-6**).
 
-Research code and working notes remain private. This overview makes no numerical performance claim.
+[Official conference program](https://isarob.org/symposium/conference_program) · [Conference website](https://isarob.org/symposium/)
 
-## Next engineering milestones
+## Research team
 
-1. Complete and document the sensor setup.
-2. Establish a repeatable recording and evaluation procedure.
-3. Integrate and test one limited feedback workflow.
-4. Document measured results, failure cases, and the limits of the prototype.
+Jake Smith · Toby Lihawa · Taiga Takahashi · Assistant Professor Nicko Caluya · Professor Damon Chandler
 
-## Conference record and team
+## Broader direction
 
-**Accepted for presentation at AROB 2027 · Session GS47-6.** The [official conference program](https://isarob.org/symposium/conference_program) lists the authors in this order:
-
-1. Tobias Lihawa
-2. Jake Smith
-3. Taiga Takahashi
-4. Nicko Caluya
-5. Damon Chandler
-
-I am a co-author of this research. The program lists Tobias first and me second. The acceptance is for a conference presentation; it is not a claim of a published journal article.
-
-The engineering question is specific: how does camera motion caused by a walker affect object detection, and what can tracking recover? This connects a practical mobility problem with evaluation of computer-vision behavior under real physical disturbances.
-
-## How to review this project
-
-- Start with the official program to verify the accepted title and team.
-- Read the project status above to distinguish component research from the planned PathOne product.
-- Research code and unpublished working notes remain private. Public results should be added alongside the final approved manuscript and reproducible evaluation artifacts.
+Through [VisionPath](https://visionpath.tech), I explore how technology can support older adults and people with visual impairments. This research focuses on the camera-vision challenge within that broader interest in assistive mobility.
