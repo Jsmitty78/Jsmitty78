@@ -82,11 +82,11 @@ Tokyo, Japan · 48 hours · ¥100,000 team prize</p>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="projects/hospital-finder.md">PBL 3 · CarePath Navigator</a></h3>
-<p><strong>Ritsumeikan University · Hospital Finder</strong></p>
-<p>A hospital comparison interface that brings distance, estimated waiting time, language support, and specialty into one place.</p>
-<p><strong>My work:</strong> project management, much of the frontend, backend contributions, and architecture documentation.</p>
+<p><strong>Project manager · Seven-person team · Ritsumeikan University</strong></p>
+<p>From about 90 survey responses and two healthcare expert interviews to a hospital-comparison prototype. Compare distance, estimated waiting time, language support, and specialty.</p>
+<p><strong>My work:</strong> weekly planning and team coordination, much of the frontend, backend contributions, system diagrams, and the final demonstration.</p>
 <p><sub>React · TypeScript · Leaflet · System design</sub></p>
-<p><a href="projects/hospital-finder.md">Case study</a> · <a href="https://daitera1.github.io/PBL3-Group-D/">Team documentation</a></p>
+<p><a href="projects/hospital-finder.md"><strong>Research, build story &amp; photos</strong></a> · <a href="https://www.canva.com/d/HZ69Dce4hykFlVs">Presentation</a></p>
 <p><sub>The portfolio demo uses seeded hospital records and example forecasts.</sub></p>
 </td>
 <td width="50%" valign="top">
@@ -169,7 +169,7 @@ Tokyo, Japan · 48 hours · ¥100,000 team prize</p>
 | Project | Product / leadership evidence | Engineering evidence |
 | :--- | :--- | :--- |
 | PENCIL Bridge | [Employee feedback and internship story](projects/bridge.md) | [Typed detection API and review console](https://github.com/Jsmitty78/pencil-people-bridge) |
-| CarePath Navigator | [89-response discovery and team roles](projects/hospital-finder.md) | [Frontend, ranking logic and architecture](projects/hospital-finder.md#implementation-map) |
+| CarePath Navigator | [Survey, expert interviews and team leadership](projects/hospital-finder.md) | [Frontend, ranking logic and architecture](projects/hospital-finder.md#implementation-map) |
 | PBL4 | [12-person delivery and coordination records](projects/pbl4.md) | [Two projector implementations and photographs](https://github.com/daitera1/PBL4-G1/tree/main/Development) |
 | Shaky Walker | [Accepted research and author credits](projects/visionpath.md) | Camera-motion evaluation and tracking research |
 
