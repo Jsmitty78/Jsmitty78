@@ -71,7 +71,7 @@ Tokyo, Japan · 48 hours · ¥100,000 team prize</p>
 <p><strong>Business case:</strong> early feedback from a Japanese brand manager informed a proposal combining employee check-ins, workplace insights, and rewards for sustainable working habits.</p>
 <p><sub>Customer discovery · Product strategy · Business modeling · Teamwork · Pitching</sub></p>
 <p><a href="https://github.com/Jsmitty78/TIBC2026"><strong>Read the business case and competition story →</strong></a></p>
-<a href="https://github.com/Jsmitty78/TIBC2026"><img src="https://raw.githubusercontent.com/Jsmitty78/TIBC2026/main/assets/first-place-award.jpg" alt="The Ikigai Work team receiving the first-place award at the Tokyo International Business Contest 2026" width="520"></a>
+<a href="https://github.com/Jsmitty78/TIBC2026"><img src="https://raw.githubusercontent.com/Jsmitty78/TIBC2026/main/assets/first-place-award.jpg" alt="The Ikigai Work team receiving the first-place award at the Tokyo International Business Contest 2026" width="320"></a>
 </td>
 </tr>
 </table>
