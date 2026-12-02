@@ -9,7 +9,7 @@
 歩行器に取り付けたカメラで、周囲の物体を安定して捉えるにはどうすればよいか。歩行に伴うカメラの揺れがリアルタイムの物体検出に与える影響を調べ、検出の安定性を高める方法を研究しています。
 
 <a href="https://isarob.org/symposium/"><img src="https://isarob.org/symposium/includes/img/beppu.png" alt="AROB 2027の開催地、大分県別府市" width="640"></a>
-<sub>開催地の写真：AROB公式サイトより。</sub>
+<p><sub>開催地の写真：AROB公式サイトより。</sub></p>
 
 <a id="related-research"></a>
 ## 研究のテーマ
