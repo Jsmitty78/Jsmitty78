@@ -112,7 +112,7 @@ Jake Smith（ジェイク・スミス）です。**立命館大学**でComputer 
 <tr>
 <td width="50%" valign="top">
 <h3><a href="projects/visionpath.ja.md">The Shaky Walker Effect</a></h3>
-<p><strong>AROB 2027 発表採択 · 2027年1月発表予定</strong></p>
+<p><strong>AROB 2027 発表採択 · 2027年1月21日発表予定</strong></p>
 <p>歩行器の動きは、リアルタイムの物体検出にどのような影響を与えるのか。歩行に伴うカメラの揺れと、検出を安定させるための手法を研究しています。</p>
 <p><strong>論文：</strong>Steadying the Shaky Walker: Benchmarking and Mitigating Gait-Induced Camera Motion for Real-Time Object Detection.</p>
 <p><sub>コンピュータービジョン · カメラの揺れ · 移動支援</sub></p>
