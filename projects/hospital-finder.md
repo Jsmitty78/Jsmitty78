@@ -4,7 +4,7 @@
 
 **PBL3 · Ritsumeikan University · Spring semester 2026 · Final presentation: July 15**
 
-**Project manager in a seven-person team · About 90 survey responses · Two expert interviews · Frontend development and system design**
+**Project manager in a seven-person team · 91 survey submissions (current response summary) · Two expert interviews · Frontend development and system design**
 
 [Try the interactive prototype](https://route-to-care-ai.lovable.app) · [View the final presentation](https://www.canva.com/d/6L-JVQVs0osVhwe) · [Explore the frontend](https://github.com/daitera1/PBL3-Group-D/tree/add-carepath-frontend/frontend/route-to-care-ai) · [Team documentation](https://daitera1.github.io/PBL3-Group-D/) · [Back to my profile](../README.md)
 
@@ -28,14 +28,37 @@ Our [presentation](https://www.canva.com/d/HZ69Dce4hykFlVs) brought together a s
 | --- | --- | --- |
 | Dr. Vito LaRocca, physician | Trust, accuracy, and language access matter when choosing a facility. | Make relevant hospital information easy to compare and communicate uncertainty. |
 | Charlene DiLoffi, hospital operations | Waiting times have many causes; poor communication adds frustration. | Treat waiting-time information as an estimate and help users prepare for their visit. |
-| Survey respondents | The deck reports that 88.9% had visited without knowing the expected wait, and 80.9% would use a prediction app. | Explore a hospital comparison workflow with waiting-time estimates alongside location and preferences. |
+| Survey respondents | In the current response summary, 81 of 91 had visited without knowing the expected wait; 73 of 90 would use a prediction app. | Explore a hospital comparison workflow with waiting-time estimates alongside location and preferences. |
 
 These findings supported the problem and interest in the concept. They were discovery research, rather than evidence that using the prototype reduced actual hospital waits.
 
-<details>
-<summary>Survey count and presentation context</summary>
+### What the survey showed
 
-The supplied presentation labels its validation sample **n = 90**; the earlier portfolio case study records **89 responses**. This page uses “about 90” because the raw survey data has not been reconciled. The percentages above are reported by the deck. Its title slide is dated **May 27**; it documents the proposal stage of the semester project discussed in the July recap.
+**91 total submissions** in the original Google Forms summary, checked **December 2, 2026**. Answer counts vary by question; the screenshots below retain the original counts and labels.
+
+<a href="../assets/pbl3-survey-long-waits.jpg"><img src="../assets/pbl3-survey-long-waits.jpg" alt="Original Google Forms pie chart: 83.5 percent of 91 respondents experienced long hospital waits" width="600"></a>
+
+**The problem:** 76 of 91 respondents (**83.5%**) had experienced long hospital waiting times.
+
+<a href="../assets/pbl3-survey-app-interest.jpg"><img src="../assets/pbl3-survey-app-interest.jpg" alt="Original Google Forms pie chart: 81.1 percent of 90 respondents would use a hospital crowdedness and waiting-time prediction app" width="600"></a>
+
+**Interest in the concept:** 73 of 90 respondents (**81.1%**) said yes, 15 said maybe, and 2 said no. Stated interest is not the same as adoption or prototype testing.
+
+<details>
+<summary>See which features respondents prioritized</summary>
+<br>
+<img src="../assets/pbl3-survey-feature-priorities.jpg" alt="Original Google Forms feature-priority chart with 89 responses; waiting-time information received 70 selections" width="600">
+
+Among the **89 people** who answered this multiple-choice question, waiting-time information received **70 selections (78.7%)**, queue prediction **42 (47.2%)**, and language support **34 (38.2%)**. Respondents could select multiple features, so the percentages do not sum to 100%.
+
+</details>
+
+<details>
+<summary>Source and presentation context</summary>
+
+These are cropped screenshots of the original **Smart Hospital Finder & Queue Experience Survey** Google Forms response summary, reached through its linked response spreadsheet. Only aggregate charts are shown here.
+
+The current form has **91 submissions**, while individual questions have different answer counts, including 90 and 89. The earlier deck labels its validation sample n = 90, and the earlier portfolio text used 89. The current totals should not be read as a reconstruction of the exact submission count on presentation day. The proposal deck is dated May 27 and the final presentation July 15, 2026.
 
 </details>
 
@@ -66,6 +89,22 @@ flowchart TD
     RANK --> UI["Cards, filters, and map"]
     UI --> COMPARE["Compare estimates and uncertainty"]
 ```
+
+## See the app in action
+
+Screenshots from the [published Lovable prototype](https://route-to-care-ai.lovable.app), captured December 2, 2026. They show the current portfolio interface, rather than an archive of the July demonstration. The public snapshot uses example data; interface labels such as “live” and “confidence” are not evidence of a verified live hospital feed or independently validated predictions.
+
+### Compare facilities on a map
+
+<a href="../assets/pbl3-app-overview.jpg"><img src="../assets/pbl3-app-overview.jpg" alt="CarePath Navigator hospital map beside fastest and closest controls, specialty and language filters, and a hospital recommendation card" width="700"></a>
+
+The comparison screen combines a facility map, **fastest / closest** controls, specialty and language filters, and hospital cards with distance, estimated wait, and recommendation rationale.
+
+### Prepare for a hospital visit
+
+<a href="../assets/pbl3-app-details.jpg"><img src="../assets/pbl3-app-details.jpg" alt="CarePath hospital details showing a prototype hourly pattern, supported languages, departments, insurance, and items to bring" width="700"></a>
+
+The detail screen brings together an **illustrative hourly pattern**, supported languages, departments, accepted insurance, and a **bring-with-you checklist**. This makes the product's purpose visible: help someone compare options and prepare for a visit.
 
 ## Final presentation · July 15, 2026
 
