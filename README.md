@@ -112,7 +112,7 @@ Tokyo, Japan · 48 hours · ¥100,000 team prize</p>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="projects/visionpath.md">The Shaky Walker Effect</a></h3>
-<p><strong>Selected for AROB 2027 · Presenting January 2027</strong></p>
+<p><strong>Selected for AROB 2027 · Presenting January 21, 2027</strong></p>
 <p>How does motion from a walker affect real-time object detection? This research examines gait-induced camera movement and approaches to keeping detections stable.</p>
 <p><strong>Paper:</strong> Steadying the Shaky Walker: Benchmarking and Mitigating Gait-Induced Camera Motion for Real-Time Object Detection.</p>
 <p><sub>Computer vision · Camera motion · Assistive mobility</sub></p>
