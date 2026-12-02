@@ -64,14 +64,14 @@ Jake Smith（ジェイク・スミス）です。**立命館大学**でComputer 
 <table>
 <tr>
 <td valign="top">
-<h3><a href="https://github.com/Jsmitty78/TIBC2026">Ikigai Work</a></h3>
+<h3><a href="https://github.com/Jsmitty78/TIBC2026/blob/main/README.ja.md">Ikigai Work</a></h3>
 <p><strong>優勝 · Tokyo International Business Contest 2026 · 2026年5月</strong><br>
 東京 · 48時間 · チーム賞金10万円</p>
 <p>日本企業の従業員のバーンアウト対策をテーマにした、ビジネスとプロダクト開発の挑戦です。大会で初めて組んだチームで、週末の48時間にB2B SaaSの構想、基本的なMVP、サブスクリプションモデル、優勝につながるピッチをまとめました。</p>
 <p><strong>事業提案：</strong>日本のブランドマネージャーから得た初期のフィードバックをもとに、従業員のチェックイン、職場の状況把握、持続可能な働き方を促す報酬制度を組み合わせました。</p>
 <p><sub>顧客調査 · プロダクト戦略 · ビジネスモデル設計 · チームワーク · ピッチ</sub></p>
-<p><a href="https://github.com/Jsmitty78/TIBC2026"><strong>事業提案と大会のストーリーを見る →</strong></a></p>
-<a href="https://github.com/Jsmitty78/TIBC2026"><img src="https://raw.githubusercontent.com/Jsmitty78/TIBC2026/main/assets/first-place-award.jpg" alt="Tokyo International Business Contest 2026で優勝したIkigai Workチームの授賞式" width="320"></a>
+<p><a href="https://github.com/Jsmitty78/TIBC2026/blob/main/README.ja.md"><strong>事業提案と大会のストーリーを見る →</strong></a></p>
+<a href="https://github.com/Jsmitty78/TIBC2026/blob/main/README.ja.md"><img src="https://raw.githubusercontent.com/Jsmitty78/TIBC2026/main/assets/first-place-award.jpg" alt="Tokyo International Business Contest 2026で優勝したIkigai Workチームの授賞式" width="320"></a>
 </td>
 </tr>
 </table>
@@ -186,7 +186,7 @@ Jake Smith（ジェイク・スミス）です。**立命館大学**でComputer 
 
 ## 受賞歴
 
-- **[優勝 — Tokyo International Business Contest 2026](https://github.com/Jsmitty78/TIBC2026)** — Ikigai Work · 2026年5月 · チーム賞金10万円
+- **[優勝 — Tokyo International Business Contest 2026](https://github.com/Jsmitty78/TIBC2026/blob/main/README.ja.md)** — Ikigai Work · 2026年5月 · チーム賞金10万円
 - **優勝** — Oxford Venture Hackathon 2026
 - **特別賞／チーム賞金10,000米ドル** — Recruit Holdings / Indeed Innovation Cup、サンフランシスコ
 - **優勝** — MIT Blueprint Hackathon 2024
