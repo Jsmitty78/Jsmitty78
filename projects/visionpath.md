@@ -18,7 +18,11 @@ How can a camera on a moving walker keep track of the world around it? Our resea
 - **Explore more stable detections:** investigate motion mitigation and tracking for real-time vision.
 - **Connect vision research to mobility needs:** study a practical challenge for camera-based assistive technology.
 
-This work grew out of my interest in assistive mobility through VisionPath and my university camera-research project.
+## From the PBL2 prototype to AROB research
+
+In our [PBL2 assistive-walker project](pbl2.md), we built a physical prototype combining obstacle detection, depth sensing, and directional audio guidance. That hands-on work led into the Shaky Walker research question: how does camera motion during walking affect detection, and how can we make it more stable?
+
+[See the PBL2 prototype, poster, and demonstration photos →](pbl2.md)
 
 ## AROB 2027
 
