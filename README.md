@@ -38,7 +38,7 @@ We tested the ten-day MVP with a real HR supervisor at PENCIL. We helped the com
 
 *Next.js · React · TypeScript · IndexedDB · Optional local Ollama analysis*
 
-### Award-winning hackathon projects
+### Award-winning projects
 
 <table>
 <tr>
@@ -58,6 +58,21 @@ We tested the ten-day MVP with a real HR supervisor at PENCIL. We helped the com
 <p><strong>My work:</strong> user research, physical prototype integration, testing, and pitching. Our team conducted 32 street interviews.</p>
 <p><sub>Python · JavaScript · Computer vision · Hardware</sub></p>
 <p><a href="https://github.com/Jsmitty78/Pathway-Oxford1stPlaceHackathon/blob/main/docs/HACKATHON_STORY.md">Build story</a> · <a href="https://github.com/Jsmitty78/Pathway-Oxford1stPlaceHackathon#original-hackathon-footage">Original demos</a></p></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/Jsmitty78/TIBC2026">Ikigai Work</a></h3>
+<p><strong>1st Place · Tokyo International Business Contest 2026 · May 2026</strong><br>
+Tokyo, Japan · 48 hours · ¥100,000 team prize</p>
+<p>A business and product challenge focused on helping Japanese companies address employee burnout. Our newly formed team developed a B2B SaaS concept, a basic MVP, a subscription model, and a winning pitch over one weekend.</p>
+<p><strong>Business case:</strong> early feedback from a Japanese brand manager informed a proposal combining employee check-ins, workplace insights, and rewards for sustainable working habits.</p>
+<p><sub>Customer discovery · Product strategy · Business modeling · Teamwork · Pitching</sub></p>
+<p><a href="https://github.com/Jsmitty78/TIBC2026"><strong>Read the business case and competition story →</strong></a></p>
+<a href="https://github.com/Jsmitty78/TIBC2026"><img src="https://raw.githubusercontent.com/Jsmitty78/TIBC2026/main/assets/first-place-award.jpg" alt="The Ikigai Work team receiving the first-place award at the Tokyo International Business Contest 2026" width="520"></a>
+</td>
 </tr>
 </table>
 
@@ -170,6 +185,7 @@ We tested the ten-day MVP with a real HR supervisor at PENCIL. We helped the com
 
 ## Recognition
 
+- **[1st Place — Tokyo International Business Contest 2026](https://github.com/Jsmitty78/TIBC2026)** — Ikigai Work · May 2026 · ¥100,000 team prize
 - **1st Place** — Oxford Venture Hackathon 2026
 - **Special Award / $10,000 team prize** — Recruit Holdings / Indeed Innovation Cup, San Francisco
 - **1st Place** — MIT Blueprint Hackathon 2024
