@@ -84,7 +84,7 @@ Tokyo, Japan · 48 hours · ¥100,000 team prize</p>
 <h3><a href="projects/hospital-finder.md">PBL 3 · CarePath Navigator</a></h3>
 <a href="projects/hospital-finder.md#see-the-app-in-action"><img src="assets/pbl3-app-overview.jpg" alt="CarePath Navigator map, hospital filters, and comparison card" width="320"></a>
 <p><strong>Project manager · Seven-person team · Ritsumeikan University</strong></p>
-<p>Informed by a survey with 91 submissions in the current response summary and two healthcare expert interviews, our team built a hospital-comparison prototype. Compare distance, estimated waiting time, language support, and specialty.</p>
+<p>A hospital-comparison prototype informed by patient surveys and two healthcare expert interviews. Compare distance, estimated waiting time, language support, and specialty.</p>
 <p><strong>My work:</strong> weekly planning and team coordination, much of the frontend, backend contributions, system diagrams, and the final demonstration.</p>
 <p><sub>React · TypeScript · Leaflet · System design</sub></p>
 <p><a href="projects/hospital-finder.md"><strong>Research, build story &amp; photos</strong></a> · <a href="https://www.canva.com/d/6L-JVQVs0osVhwe">Final presentation</a></p>

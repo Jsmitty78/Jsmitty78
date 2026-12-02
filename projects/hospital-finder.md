@@ -4,7 +4,7 @@
 
 **PBL3 · Ritsumeikan University · Spring semester 2026 · Final presentation: July 15**
 
-**Project manager in a seven-person team · 91 survey submissions (current response summary) · Two expert interviews · Frontend development and system design**
+**Project manager in a seven-person team · 91 survey submissions¹ · Two expert interviews · Frontend development and system design**
 
 [Try the interactive prototype](https://route-to-care-ai.lovable.app) · [View the final presentation](https://www.canva.com/d/6L-JVQVs0osVhwe) · [Explore the frontend](https://github.com/daitera1/PBL3-Group-D/tree/add-carepath-frontend/frontend/route-to-care-ai) · [Team documentation](https://daitera1.github.io/PBL3-Group-D/) · [Back to my profile](../README.md)
 
@@ -18,7 +18,28 @@ I coordinated our seven-person team, built much of the frontend, contributed to 
 
 ## The problem we chose
 
-Finding a nearby hospital is only part of the decision. Patients also want to know how long they might wait, whether the facility offers the right specialty, and whether they can communicate with its staff. Our project explored how a comparison tool could make those choices clearer before arrival.
+The idea came from our own experience visiting clinics and doctors in Japan: long waits, little information before arrival, and no easy way to tell whether the closest facility would actually be the fastest option. We wanted to help people compare travel distance and expected waiting time, alongside language support and medical specialty, before deciding where to go.
+
+### Why we used Hong Kong data — and kept this as a university project
+
+**Our intended setting was Japan.** We reached out to several Japanese hospitals to ask about access to waiting-time data for our research, but we were unable to secure the data or partnerships we needed. The information we sought was not publicly available, and the hospitals we contacted were unable or unwilling to share it for the project.
+
+To continue developing and evaluating the concept, we used **publicly available hospital waiting-time datasets from Hong Kong**. This gave us an accessible data source for the university work, but it did not establish that the system would perform the same way in Japanese clinics or hospitals.
+
+**Data access was the main reason we did not take the project further in Japan.** CarePath remained a university prototype. Continuing toward a Japanese deployment would have required hospital partners and access to suitable local waiting-time data. The public portfolio demo remains a separate demonstration using example data.
+
+
+## My contribution
+
+| Area | My work |
+| --- | --- |
+| Project management | Organized weekly meetings, assigned tasks, tracked progress, and coordinated the team's schedule. |
+| Product and requirements | Helped translate the research into software requirements and the hospital-comparison workflow. |
+| Software development | Built much of the frontend and contributed to backend work. |
+| System design | Worked on architecture documentation, including state and sequence diagrams. |
+| Delivery | Contributed to testing, the final demonstration, and the presentation. |
+
+The project was a team effort. The contribution breakdown below credits the shared work and documented responsibilities.
 
 ## Research that shaped the product
 
@@ -34,20 +55,20 @@ These findings supported the problem and interest in the concept. They were disc
 
 ### What the survey showed
 
-**91 total submissions** in the original Google Forms summary, checked **December 2, 2026**. Answer counts vary by question; the screenshots below retain the original counts and labels.
+¹ **91 total submissions** in the original Google Forms summary, checked **December 2, 2026**. Answer counts vary by question; the screenshots below retain the original counts and labels.
 
-<a href="../assets/pbl3-survey-long-waits.jpg"><img src="../assets/pbl3-survey-long-waits.jpg" alt="Original Google Forms pie chart: 83.5 percent of 91 respondents experienced long hospital waits" width="600"></a>
+<a href="../assets/pbl3-survey-long-waits.jpg"><img src="../assets/pbl3-survey-long-waits.jpg" alt="Original Google Forms pie chart: 83.5 percent of 91 respondents experienced long hospital waits" width="560"></a>
 
 **The problem:** 76 of 91 respondents (**83.5%**) had experienced long hospital waiting times.
 
-<a href="../assets/pbl3-survey-app-interest.jpg"><img src="../assets/pbl3-survey-app-interest.jpg" alt="Original Google Forms pie chart: 81.1 percent of 90 respondents would use a hospital crowdedness and waiting-time prediction app" width="600"></a>
+<a href="../assets/pbl3-survey-app-interest.jpg"><img src="../assets/pbl3-survey-app-interest.jpg" alt="Original Google Forms pie chart: 81.1 percent of 90 respondents would use a hospital crowdedness and waiting-time prediction app" width="560"></a>
 
 **Interest in the concept:** 73 of 90 respondents (**81.1%**) said yes, 15 said maybe, and 2 said no. Stated interest is not the same as adoption or prototype testing.
 
 <details>
 <summary>See which features respondents prioritized</summary>
 <br>
-<img src="../assets/pbl3-survey-feature-priorities.jpg" alt="Original Google Forms feature-priority chart with 89 responses; waiting-time information received 70 selections" width="600">
+<img src="../assets/pbl3-survey-feature-priorities.jpg" alt="Original Google Forms feature-priority chart with 89 responses; waiting-time information received 70 selections" width="560">
 
 Among the **89 people** who answered this multiple-choice question, waiting-time information received **70 selections (78.7%)**, queue prediction **42 (47.2%)**, and language support **34 (38.2%)**. Respondents could select multiple features, so the percentages do not sum to 100%.
 
@@ -61,18 +82,6 @@ These are cropped screenshots of the original **Smart Hospital Finder & Queue Ex
 The current form has **91 submissions**, while individual questions have different answer counts, including 90 and 89. The earlier deck labels its validation sample n = 90, and the earlier portfolio text used 89. The current totals should not be read as a reconstruction of the exact submission count on presentation day. The proposal deck is dated May 27 and the final presentation July 15, 2026.
 
 </details>
-
-## My contribution
-
-| Area | My work |
-| --- | --- |
-| Project management | Organized weekly meetings, assigned tasks, tracked progress, and coordinated the team's schedule. |
-| Product and requirements | Helped translate the research into software requirements and the hospital-comparison workflow. |
-| Software development | Built much of the frontend and contributed to backend work. |
-| System design | Worked on architecture documentation, including state and sequence diagrams. |
-| Delivery | Contributed to testing, the final demonstration, and the presentation. |
-
-The project was a team effort. The contribution breakdown below credits the shared work and documented responsibilities.
 
 ## From proposal to prototype
 
@@ -92,17 +101,17 @@ flowchart TD
 
 ## See the app in action
 
-Screenshots from the [published Lovable prototype](https://route-to-care-ai.lovable.app), captured December 2, 2026. They show the current portfolio interface, rather than an archive of the July demonstration. The public snapshot uses example data; interface labels such as “live” and “confidence” are not evidence of a verified live hospital feed or independently validated predictions.
+Screenshots from the [published Lovable prototype](https://route-to-care-ai.lovable.app), captured December 2, 2026. **Click an image to view it full size.** These show the current portfolio demo with example data, not the original July demonstration or a verified live hospital feed.
 
 ### Compare facilities on a map
 
-<a href="../assets/pbl3-app-overview.jpg"><img src="../assets/pbl3-app-overview.jpg" alt="CarePath Navigator hospital map beside fastest and closest controls, specialty and language filters, and a hospital recommendation card" width="700"></a>
+<a href="../assets/pbl3-app-overview.jpg"><img src="../assets/pbl3-app-overview.jpg" alt="CarePath Navigator hospital map beside fastest and closest controls, specialty and language filters, and a hospital recommendation card" width="640"></a>
 
 The comparison screen combines a facility map, **fastest / closest** controls, specialty and language filters, and hospital cards with distance, estimated wait, and recommendation rationale.
 
 ### Prepare for a hospital visit
 
-<a href="../assets/pbl3-app-details.jpg"><img src="../assets/pbl3-app-details.jpg" alt="CarePath hospital details showing a prototype hourly pattern, supported languages, departments, insurance, and items to bring" width="700"></a>
+<a href="../assets/pbl3-app-details.jpg"><img src="../assets/pbl3-app-details.jpg" alt="CarePath hospital details showing a prototype hourly pattern, supported languages, departments, insurance, and items to bring" width="640"></a>
 
 The detail screen brings together an **illustrative hourly pattern**, supported languages, departments, accepted insurance, and a **bring-with-you checklist**. This makes the product's purpose visible: help someone compare options and prepare for a visit.
 
