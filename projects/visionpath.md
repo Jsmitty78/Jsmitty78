@@ -9,7 +9,7 @@
 How can a camera on a moving walker keep track of the world around it? Our research examines how gait-induced camera motion affects real-time object detection and explores ways to keep detections stable.
 
 <a href="https://isarob.org/symposium/"><img src="https://isarob.org/symposium/includes/img/beppu.png" alt="Beppu, Japan — host city of AROB 2027" width="640"></a>
-<sub>Host-city image from the official AROB website.</sub>
+<p><sub>Host-city image from the official AROB website.</sub></p>
 
 <a id="related-research"></a>
 ## Research focus
