@@ -22,8 +22,8 @@ A guide to my public projects, collaborative work, and early research. Team proj
 
 | Project | Current scope | Public material |
 | :--- | :--- | :--- |
-| **VisionPath / PathOne** | Product discovery and camera-based assistive-mobility research. Integrated walker development remains unfinished. | [Research overview and milestones](visionpath.md). |
-| **Shaky Walker study** | Research into gait-induced camera motion and object detection. Accepted for presentation at AROB 2027; no independently verified performance claims here. | [Research context](visionpath.md#related-research). Working source remains private. |
+| **VisionPath / PathOne** | Product discovery and camera-based assistive-mobility research. | [Research overview](visionpath.md). |
+| **Shaky Walker study** | Gait-induced camera motion and stable object detection. Selected for AROB 2027, presenting January 2027. | [Research and conference details](visionpath.md#related-research). |
 | **HumanKey** | Elder-fraud prevention concept developed for an innovation challenge. Listed as concept work, not a shipped application. | No public runnable implementation linked. |
 
 ## Repository coverage
