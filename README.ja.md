@@ -38,7 +38,7 @@ Jake Smith（ジェイク・スミス）です。**立命館大学**でComputer 
 
 *Next.js · React · TypeScript · IndexedDB · 任意で利用するローカルOllama分析*
 
-### 受賞したハッカソンプロジェクト
+### 受賞プロジェクト
 
 <table>
 <tr>
@@ -61,17 +61,33 @@ Jake Smith（ジェイク・スミス）です。**立命館大学**でComputer 
 </tr>
 </table>
 
+<table>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/Jsmitty78/TIBC2026">Ikigai Work</a></h3>
+<p><strong>優勝 · Tokyo International Business Contest 2026 · 2026年5月</strong><br>
+東京 · 48時間 · チーム賞金10万円</p>
+<p>日本企業の従業員のバーンアウト対策をテーマにした、ビジネスとプロダクト開発の挑戦です。大会で初めて組んだチームで、週末の48時間にB2B SaaSの構想、基本的なMVP、サブスクリプションモデル、優勝につながるピッチをまとめました。</p>
+<p><strong>事業提案：</strong>日本のブランドマネージャーから得た初期のフィードバックをもとに、従業員のチェックイン、職場の状況把握、持続可能な働き方を促す報酬制度を組み合わせました。</p>
+<p><sub>顧客調査 · プロダクト戦略 · ビジネスモデル設計 · チームワーク · ピッチ</sub></p>
+<p><a href="https://github.com/Jsmitty78/TIBC2026"><strong>事業提案と大会のストーリーを見る →</strong></a></p>
+<a href="https://github.com/Jsmitty78/TIBC2026"><img src="https://raw.githubusercontent.com/Jsmitty78/TIBC2026/main/assets/first-place-award.jpg" alt="Tokyo International Business Contest 2026で優勝したIkigai Workチームの授賞式" width="320"></a>
+</td>
+</tr>
+</table>
+
 ### 大学でのエンジニアリング
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="projects/hospital-finder.ja.md">PBL 3 · CarePath Navigator</a></h3>
-<p><strong>立命館大学 · Hospital Finder</strong></p>
-<p>距離、推定待ち時間、対応言語、診療分野を一つの画面で比較できる病院検索インターフェースです。</p>
-<p><strong>私の担当：</strong>プロジェクト管理、フロントエンドの大部分、バックエンドの一部、アーキテクチャの文書化。</p>
+<a href="projects/hospital-finder.ja.md#アプリの画面"><img src="assets/pbl3-app-overview.jpg" alt="CarePath Navigatorの地図、病院の絞り込み、比較カード" width="320"></a>
+<p><strong>プロジェクトマネージャー · 7人チーム · 立命館大学</strong></p>
+<p>利用者アンケートと2件の医療分野の専門家インタビューをもとに開発した、病院比較プロトタイプです。距離、推定待ち時間、対応言語、診療分野を比較できます。</p>
+<p><strong>私の担当：</strong>週次の計画とチーム調整、フロントエンドの大部分、バックエンドの一部、システム設計図、最終デモ。</p>
 <p><sub>React · TypeScript · Leaflet · システム設計</sub></p>
-<p><a href="projects/hospital-finder.ja.md">開発事例</a> · <a href="https://daitera1.github.io/PBL3-Group-D/">チームの技術資料</a></p>
+<p><a href="projects/hospital-finder.ja.md"><strong>調査・開発ストーリー・写真</strong></a> · <a href="https://www.canva.com/d/6L-JVQVs0osVhwe">最終発表資料</a></p>
 <p><sub>ポートフォリオのデモでは、事前に用意した病院データとサンプルの予測値を使用しています。</sub></p>
 </td>
 <td width="50%" valign="top">
@@ -154,7 +170,7 @@ Jake Smith（ジェイク・スミス）です。**立命館大学**でComputer 
 | プロジェクト | プロダクト・リーダーシップ面の記録 | 技術面の記録 |
 | :--- | :--- | :--- |
 | PENCIL Bridge | [社員からのフィードバックとインターンシップのストーリー](projects/bridge.ja.md) | [型を定義した検出APIと確認画面](https://github.com/Jsmitty78/pencil-people-bridge) |
-| CarePath Navigator | [89件の回答に基づく調査とチームの役割](projects/hospital-finder.ja.md) | [フロントエンド、順位付けロジック、アーキテクチャ](projects/hospital-finder.ja.md#implementation-map) |
+| CarePath Navigator | [アンケート・専門家インタビュー・チームの進行](projects/hospital-finder.ja.md) | [フロントエンド、順位付けロジック、アーキテクチャ](projects/hospital-finder.ja.md#implementation-map) |
 | PBL4 | [12人のチームの進行・調整記録](projects/pbl4.ja.md) | [2種類のプロジェクター実装と写真](https://github.com/daitera1/PBL4-G1/tree/main/Development) |
 | Shaky Walker | [採択された研究と著者情報](projects/visionpath.ja.md) | カメラの揺れの評価とトラッキングに関する研究 |
 
@@ -170,6 +186,7 @@ Jake Smith（ジェイク・スミス）です。**立命館大学**でComputer 
 
 ## 受賞歴
 
+- **[優勝 — Tokyo International Business Contest 2026](https://github.com/Jsmitty78/TIBC2026)** — Ikigai Work · 2026年5月 · チーム賞金10万円
 - **優勝** — Oxford Venture Hackathon 2026
 - **特別賞／チーム賞金10,000米ドル** — Recruit Holdings / Indeed Innovation Cup、サンフランシスコ
 - **優勝** — MIT Blueprint Hackathon 2024
