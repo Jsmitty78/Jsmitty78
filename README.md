@@ -86,7 +86,7 @@ Tokyo, Japan · 48 hours · ¥100,000 team prize</p>
 <p>From about 90 survey responses and two healthcare expert interviews to a hospital-comparison prototype. Compare distance, estimated waiting time, language support, and specialty.</p>
 <p><strong>My work:</strong> weekly planning and team coordination, much of the frontend, backend contributions, system diagrams, and the final demonstration.</p>
 <p><sub>React · TypeScript · Leaflet · System design</sub></p>
-<p><a href="projects/hospital-finder.md"><strong>Research, build story &amp; photos</strong></a> · <a href="https://www.canva.com/d/HZ69Dce4hykFlVs">Presentation</a></p>
+<p><a href="projects/hospital-finder.md"><strong>Research, build story &amp; photos</strong></a> · <a href="https://www.canva.com/d/6L-JVQVs0osVhwe">Final presentation</a></p>
 <p><sub>The portfolio demo uses seeded hospital records and example forecasts.</sub></p>
 </td>
 <td width="50%" valign="top">
