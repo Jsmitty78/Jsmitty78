@@ -80,6 +80,20 @@ Tokyo, Japan · 48 hours · ¥100,000 team prize</p>
 
 <table>
 <tr>
+<td width="220" valign="top">
+<a href="projects/pbl2.md"><img src="assets/pbl2-team-demo.jpg" alt="PBL2 assistive-walker prototype demonstration" width="200"></a>
+</td>
+<td valign="top">
+<h3><a href="projects/pbl2.md">PBL 2 · Vision-based assistive walker</a></h3>
+<p>Our team built a walker-mounted prototype combining indoor obstacle detection, distance estimation, and directional audio guidance, presented through a poster and hands-on demonstration.</p>
+<p><sub>YOLO11n · Intel RealSense · RGB-D · Audio guidance</sub></p>
+<p><a href="projects/pbl2.md">Project overview, poster &amp; photos</a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="projects/hospital-finder.md">PBL 3 · CarePath Navigator</a></h3>
 <a href="projects/hospital-finder.md#see-the-app-in-action"><img src="assets/pbl3-app-overview.jpg" alt="CarePath Navigator map, hospital filters, and comparison card" width="320"></a>

@@ -80,6 +80,20 @@ Jake Smith（ジェイク・スミス）です。**立命館大学**でComputer 
 
 <table>
 <tr>
+<td width="220" valign="top">
+<a href="projects/pbl2.ja.md"><img src="assets/pbl2-team-demo.jpg" alt="PBL2 assistive-walker prototype demonstration" width="200"></a>
+</td>
+<td valign="top">
+<h3><a href="projects/pbl2.ja.md">PBL 2 · 画像認識を活用した歩行支援</a></h3>
+<p>屋内の障害物を検出し、距離を推定して方向を音声で知らせる、歩行器搭載型のプロトタイプをチームで開発。ポスター発表と実機デモで成果を紹介しました。</p>
+<p><sub>YOLO11n · Intel RealSense · RGB-D · Audio guidance</sub></p>
+<p><a href="projects/pbl2.ja.md">プロジェクト概要・ポスター・写真</a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <h3><a href="projects/hospital-finder.ja.md">PBL 3 · CarePath Navigator</a></h3>
 <a href="projects/hospital-finder.ja.md#アプリの画面"><img src="assets/pbl3-app-overview.jpg" alt="CarePath Navigatorの地図、病院の絞り込み、比較カード" width="320"></a>
